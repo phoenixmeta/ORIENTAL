@@ -1,0 +1,226 @@
+{
+  "units": "metres, digital staging only",
+  "up": "+Y",
+  "forward": "-Z",
+  "floor_y": -2.68273,
+  "path_exit": [
+    0,
+    -2.68273,
+    -22.06
+  ],
+  "gate": [
+    {
+      "name": "G01_MoonGate_Limestone",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "G02_Ridge_CeladonAndGold",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "G03_SideScreens",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "G04_Hinge_L",
+      "translation": [
+        -1.5939299999999998,
+        -2.68273,
+        0
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "G04_Hinge_R",
+      "translation": [
+        1.6653,
+        -2.68273,
+        0
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "G05_TravellingEmbroideryHoop",
+      "translation": [
+        0,
+        0.18,
+        0.119
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "G06_Sill",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "G07_SilkLanterns",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 7
+    }
+  ],
+  "forest": [
+    {
+      "name": "F01_CurvedPath",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "F02_StreamAndStone",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "F03_Bamboo_W",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "F03_Bamboo_E",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "F04_WhiteMagnolia",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "F05_WoodenFrameAndWarp",
+      "translation": [
+        -3.42,
+        -2.68273,
+        -8.45
+      ],
+      "rotation": [
+        0,
+        0.4259394650659996,
+        0,
+        0.9047516632199634
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "F06_Gauze_1",
+      "translation": [
+        3.35,
+        -2.68273,
+        -6.82
+      ],
+      "rotation": [
+        0,
+        -0.45733844717895544,
+        0,
+        0.8892927216231682
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "F06_Gauze_2",
+      "translation": [
+        3.24,
+        -2.68273,
+        -10.32
+      ],
+      "rotation": [
+        0,
+        -0.45733844717895544,
+        0,
+        0.8892927216231682
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "F06_Gauze_3",
+      "translation": [
+        3.13,
+        -2.68273,
+        -13.82
+      ],
+      "rotation": [
+        0,
+        -0.45733844717895544,
+        0,
+        0.8892927216231682
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "F06b_ForestCrown",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "F07_ThresholdAndCanopy",
+      "translation": [
+        0,
+        -2.68273,
+        -20.7
+      ],
+      "mesh": 10
+    }
+  ],
+  "animation_camera": [
+    {
+      "type": "orthographic",
+      "orthographic": {
+        "xmag": 6.4,
+        "ymag": 3.6,
+        "znear": 0.01,
+        "zfar": 45
+      },
+      "name": "Gate 1280 x 720"
+    }
+  ],
+  "animation_layer": "render phoenix in a separate orthographic pass. Do not let gate depth clip the loop.",
+  "gate_open_yaw_rad": 1.7655750713174636,
+  "gate_centre_x": 0,
+  "animation_placement": "initial breast (0.17,0.26,0), ring centre (0,0.18,0.119)"
+}

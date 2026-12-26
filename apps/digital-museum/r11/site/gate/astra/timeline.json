@@ -1,0 +1,84 @@
+{
+  "id": "PO-R09-R02",
+  "duration_seconds": 7.2,
+  "trigger": "visitor",
+  "rate": 24,
+  "frame_count": 173,
+  "time_base": "1/24000",
+  "ticks_per_frame": 1000,
+  "last_frame_ticks": 800,
+  "film_cuts": 0,
+  "phoenix": "Phoenix_Flight_7s2",
+  "gate": "R02_Open_Inward_7s2",
+  "segments": [
+    {
+      "name": "鳳棲",
+      "start_s": 0,
+      "end_s": 0.8,
+      "first_frame": 0,
+      "last_frame": 19,
+      "subclip": null
+    },
+    {
+      "name": "鳳醒",
+      "start_s": 0.8,
+      "end_s": 1.7,
+      "first_frame": 20,
+      "last_frame": 40,
+      "subclip": "Phoenix_Takeoff"
+    },
+    {
+      "name": "鳳舞",
+      "start_s": 1.7,
+      "end_s": 3.7,
+      "first_frame": 41,
+      "last_frame": 88,
+      "subclip": "Phoenix_Orbit"
+    },
+    {
+      "name": "啟門",
+      "start_s": 3.7,
+      "end_s": 5.3,
+      "first_frame": 89,
+      "last_frame": 127,
+      "subclip": null
+    },
+    {
+      "name": "引境",
+      "start_s": 5.3,
+      "end_s": 7.2,
+      "first_frame": 128,
+      "last_frame": 172,
+      "subclip": "Phoenix_Glide"
+    }
+  ],
+  "sync": {
+    "eye_open_s": [
+      0.8,
+      1.02
+    ],
+    "wing_open_s": [
+      0.95,
+      1.36
+    ],
+    "rotation_over_orbit_rad": 6.283185307179586,
+    "hoop_withdraw_s": [
+      3.67,
+      4.84
+    ],
+    "tail_glint_s": [
+      3.78,
+      4.35
+    ],
+    "tail_near_seam_frame": 98,
+    "hinge_s": [
+      3.7,
+      5.3
+    ],
+    "forest_to_foyer_blend_s": [
+      6.304,
+      6.724
+    ],
+    "r08_entry_index": 0
+  }
+}

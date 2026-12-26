@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#031b16"><title>鳳啟東方 · 东方刺绣数字艺术馆</title><link rel="stylesheet" href="museum.css"><link rel="stylesheet" href="gate/door.css"></head>
+<body>
+<header></header><div id="scroller"><div id="stage"><main id="space"></main><footer></footer></div>
+
+<div id="below"></div></div>
+<dialog id="overlay"></dialog><dialog id="tea-preview" style="width:min(920px,92vw);max-height:90vh;background:#f5efe2;color:#254c40;border:1px solid #b99b65">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<figure style="margin:0"></figure>
+</dialog><noscript>鳳啟東方 · 请启用 JavaScript 参观展馆。</noscript>
+<section id="walk" hidden></section>
+<section id="time-gate" data-phase="idle" hidden aria-labelledby="gate-title">
+ <div class="gate-view">
+  <canvas id="gate-image" width="1280" height="720" aria-hidden="true"></canvas>
+  <button type="button" id="gate-seal" aria-describedby="gate-call"></button>
+ </div>
+ <div class="gate-heading"><small>PHOENIX ORIENTAL</small><h1 id="gate-title"></h1></div>
+ <div class="gate-nav">
+  <button id="gate-web"></button>
+  <select id="gate-lang" aria-label="Language"><option>简</option><option>繁</option><option>EN</option></select>
+ </div>
+ <div class="gate-actions">
+  <button id="gate-call"></button>
+  <button id="gate-direct"></button>
+ </div>
+ <div class="gate-notice" role="status" aria-live="polite"></div>
+ <button id="gate-retry" hidden></button>
+</section><script src="media.js"></script><script src="r06.js"></script><script src="catalog.js"></script><script src="museum.js"></script><script src="r08-materials.js"></script><script src="r08-scenes.js"></script><script src="r08-routing.js"></script><script src="walk.js"></script>
+<script src="gate/realtime.js"></script><script src="gate/door.js"></script></body></html>
