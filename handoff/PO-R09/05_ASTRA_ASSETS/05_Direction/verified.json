@@ -1,0 +1,103 @@
+{
+  "01_Phoenix/phoenix.glb": {
+    "sha256": "2eed897f1a5c82f4d2ce5690bc163b5e27ebbcf07f80a4ddba0d083accde8e24",
+    "vertices": 29335,
+    "triangles": 50916,
+    "meshes": 1,
+    "nodes": 1206,
+    "joints": 1203,
+    "animations_s": {
+      "Phoenix_Flight_7s2": 7.2,
+      "Phoenix_Takeoff": 0.9,
+      "Phoenix_Orbit": 2.0,
+      "Phoenix_Glide": 1.9
+    }
+  },
+  "02_Gate/TimeGate.glb": {
+    "sha256": "c56915e9bdebcf81fbf46c9460f87b94bc95d6dc6a9c2c6d58e66b3266a09c59",
+    "vertices": 44863,
+    "triangles": 70192,
+    "meshes": 8,
+    "nodes": 8,
+    "joints": 0,
+    "animations_s": {
+      "R02_Open_Inward_7s2": 7.2
+    }
+  },
+  "02_Gate/parts/Body.glb": {
+    "sha256": "98726a3dbf5cde6c9cb4a4c8f0b93b5253cd723d116cccec01bcc94530992e0a",
+    "vertices": 29953,
+    "triangles": 48944,
+    "meshes": 5,
+    "nodes": 5,
+    "joints": 0,
+    "animations_s": {}
+  },
+  "02_Gate/parts/Hoop.glb": {
+    "sha256": "99b8ab39906473a33e7f274a8d7112d9c287585a51362677c8944227ca47ce4f",
+    "vertices": 6630,
+    "triangles": 9528,
+    "meshes": 1,
+    "nodes": 1,
+    "joints": 0,
+    "animations_s": {
+      "R02_Open_Inward_7s2": 7.2
+    }
+  },
+  "02_Gate/parts/Left.glb": {
+    "sha256": "11b374ab532d2a00d8e6bab176fade3e0dd30cb92833c19d19a6c907a839211c",
+    "vertices": 4140,
+    "triangles": 5860,
+    "meshes": 1,
+    "nodes": 1,
+    "joints": 0,
+    "animations_s": {
+      "R02_Open_Inward_7s2": 7.2
+    }
+  },
+  "02_Gate/parts/Right.glb": {
+    "sha256": "95f63d94a7eeff37b6e0ef945d49d8d92ddb95aa47565dbda7b931699dd26ebe",
+    "vertices": 4140,
+    "triangles": 5860,
+    "meshes": 1,
+    "nodes": 1,
+    "joints": 0,
+    "animations_s": {
+      "R02_Open_Inward_7s2": 7.2
+    }
+  },
+  "03_Forest/TimeForest.glb": {
+    "sha256": "31c2a54395d0b8fdfd9af83321169db06d9fd5660e8a7c3dfead915cd2994199",
+    "vertices": 127725,
+    "triangles": 165204,
+    "meshes": 11,
+    "nodes": 11,
+    "joints": 0,
+    "animations_s": {}
+  },
+  "movie": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 854,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "time_base": "1/24000",
+        "nb_frames": "173"
+      }
+    ],
+    "format": {
+      "duration": "7.200000",
+      "size": "1882269"
+    },
+    "sha256": "6615fc1b8cb2455a7df93f960c4c6665089e85c0138bf751bec88c3ba3edc0d9",
+    "pts_tick": "1/24000",
+    "last_duration_ticks": 800
+  },
+  "verified_originals": {
+    "logo": "a60a45010d5ecd854c553cc91c603a9136cd5654aac61064f4f89a6131a5f00c",
+    "pdf": "ef2f1e4a2a5078fa46ff1757ce6addae925aee7b7c1dd562a49798b740fa14c8"
+  }
+}

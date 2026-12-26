@@ -1,0 +1,9 @@
+Joints 2347 Vertices 29335 Triangles 50916
+Control joints 1203 plus animated breast root
+Phoenix_Flight_7s2 2381 178 7.2
+Phoenix_Takeoff 2381 23 0.9
+Phoenix_Orbit 2381 50 2.0
+Phoenix_Glide 2381 47 1.9
+Validated all subclip samples, 29335 vertices, 50916 triangles, 1203 joints
+Decoded master vs raster input, all frames maximum 3-D error in pixel units 6.251503112108491e-05
+Alpha union [130  22] [1071  646]
