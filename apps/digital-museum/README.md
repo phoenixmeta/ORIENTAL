@@ -1,3 +1,5 @@
-# apps/digital-museum
+# 鳳啟東方數字藝術館
 
-Reserved directory. No production implementation or private assets included.
+R06 四館統一候選位於 [r06/](r06/README.md)。完整啟動與私有素材接入方式見該目錄。主分支尚未簽收發布。
+
+RELEASE HOLD

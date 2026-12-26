@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>經典潮繡 · R06 單館審樣</title>
+<link rel="stylesheet" href="review.css">
+<main>
+  <p><a href="../../index.html">返回四館總覽</a></p>
+  <header><div><p>鳳啟東方 · 繡裏乾坤</p><h1>經典潮繡</h1></div><span>R06 · 雙面展架</span></header>
+  <section class="viewport" aria-label="經典潮繡館即時畫面">
+    <canvas id="view" tabindex="0" aria-label="經典潮繡館三維參觀"></canvas>
+    <img id="approved" hidden data-src="../../assets/r06-approved.jpg" alt="經典潮繡館 R06 簽收畫面">
+    <p id="notice" role="status"></p>
+    <div class="touch" aria-label="方向控制">
+      <button data-key="w" aria-label="前進">↑</button>
+      <div><button data-key="a" aria-label="左移">←</button><button data-key="s" aria-label="後退">↓</button><button data-key="d" aria-label="右移">→</button></div>
+    </div>
+  </section>
+  <nav aria-label="參觀視角">
+    <button data-view="entry">入館見《好運來》</button><button data-view="side">右側看架</button><button data-view="back">背面看繡</button><button data-view="match">《麟吐玉書》主展牆</button><button data-view="approved">簽收原圖</button>
+  </nav>
+  <div class="under">
+    <small>拖曳轉向 · WASD 行走</small>
+    <div><button data-art="good">看《好運來》原照</button><button data-art="qilin">看《麟吐玉書》原照</button></div>
+  </div>
+</main>
+<dialog id="art">
+  <form method="dialog"><button aria-label="關閉">×</button></form>
+  <h2></h2><div class="images"></div>
+</dialog>
+<script src="../../media.js"></script>
+<script>
+if(window.ORIENTAL_LOCAL_MEDIA){
+ const approved=document.querySelector("#approved");approved.src=approved.dataset.src;
+ const script=document.createElement('script');script.src='gallery.js';document.body.appendChild(script);
+}else{
+ document.querySelector('.viewport').hidden=true;
+ document.querySelectorAll('nav,.under').forEach(el=>el.hidden=true);
+ const note=document.createElement('p');note.textContent='此審樣需要私有素材包。請依 ASSET-OVERLAY.md 接入素材。';
+ document.querySelector('main').appendChild(note);
+}
+</script>
+</html>
