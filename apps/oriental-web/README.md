@@ -1,3 +1,15 @@
-# apps/oriental-web
+# 鳳啟東方 · PHOENIX ORIENTAL
 
-Reserved directory. No production implementation or private assets included.
+首頁即「鳳啟時光之門」。點中央鳳凰圓徽或「啟門入境」，播放 7.2 秒 2D 影像導覽後進入「八方來風」。手機地圖另有可觸控的八館廊文字列表。品牌故事、創辦人手記和四大藝術系列由「品牌與展藏」開啟。
+
+在倉庫根目錄執行 `python3 -m http.server 8080 --bind 127.0.0.1`，瀏覽 http://127.0.0.1:8080/ 。應用入口為 `/apps/oriental-web/`，品牌副頁為 `about.html`。靜態構建輸出位於 `dist/oriental/`，可掛載於網站 `/oriental/` 路徑。
+
+## 視覺來源
+
+- PO-WEB-01-Source.zip 的 SHA-256 為 `796921dc4fdfccfe1f9dbba861f0356982e593a44c49711b18920ee890204094`。沿用品牌及創辦人文案，序廳、絲線道具圖及 A 版標識為網頁預覽衍生檔。
+- 門、白蘭森林與八方導覽沿用已交付的場景預覽。《月白五馆三廊》以 1,140 像素網頁圖呈現，座標沿用二維樣板。
+- 7.2 秒影片的 Git blob 為 `9721a8213727fa988444a7e4d80cce0d0f515586`。它是明示的 2D 影像導覽，不代表實時 WebGL 互動。
+- Astra 正式鳳凰、門體、森林 GLB 與其母版保持私有，不包含於公開版本。
+- 完整茶文化資料、圖板與放大對照均在私有候選。公開分支提供品牌首頁、數字展館入口和策展簡介。
+
+`SHA256SUMS.txt` 可核對本應用檔案。公開站點正式網址需由主站托管方接入；本倉庫 CI 產生 `oriental-static` 靜態檔案包。

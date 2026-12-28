@@ -2,7 +2,11 @@
 
 Public-safe repository scaffold for an Oriental digital art and cultural exhibition platform.
 
-Status: scaffold only; no deployment or release approved.
+## Homepage candidate
+
+[Open the homepage source](apps/oriental-web/index.html) or see the [local preview instructions](apps/oriental-web/README.md). The homepage opens the Phoenix Gate of Time and the five pavilions and three corridors.
+
+Status: public 2D homepage source. CI verifies and packages the static `/oriental/` artifact. The official domain route is managed by the host site.
 
 Four collections: classic embroidery, Chinese paintings, original art, and lifestyle gifts.
 

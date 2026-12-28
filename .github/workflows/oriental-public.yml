@@ -1,0 +1,46 @@
+name: ORIENTAL public 2D site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apps/oriental-web/**'
+      - 'index.html'
+      - 'tests/oriental-public.test.mjs'
+      - 'tools/build-oriental-static.mjs'
+      - '.github/workflows/oriental-public.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'apps/oriental-web/**'
+      - 'index.html'
+      - 'tests/oriental-public.test.mjs'
+      - 'tools/build-oriental-static.mjs'
+      - '.github/workflows/oriental-public.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24.24.0'
+      - name: Verify assets, paths and public boundary
+        run: node --test tests/oriental-public.test.mjs
+      - name: Check browser script syntax
+        run: find apps/oriental-web -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
+      - name: Build /oriental static artifact
+        run: node tools/build-oriental-static.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: oriental-static
+          path: dist/oriental/
+          if-no-files-found: error
