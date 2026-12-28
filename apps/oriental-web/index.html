@@ -2,80 +2,15 @@
 <html lang="zh-Hant">
 <head>
  <meta charset="utf-8">
- <meta name="viewport" content="width=device-width, initial-scale=1">
- <meta name="theme-color" content="#0d271f">
- <meta name="description" content="鳳啟東方由潮州出發，呈現潮繡、原創藝術與錦繡生活。循鳳啟時光之門，走進五行繡境。">
- <title>鳳啟東方 · PHOENIX ORIENTAL</title>
- <link rel="preload" href="assets/foyer.webp" as="image">
- <link rel="stylesheet" href="home.css">
- <script src="stories.js" defer></script>
- <script src="home.js" defer></script>
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#0c2d26">
+ <title>鳳啟東方 · 鳳啟時光之門</title>
+ <link rel="stylesheet" href="museum/immersive/museum.css">
+ <script src="museum/immersive/content.js" defer></script>
+ <script src="museum/immersive/museum.js" defer></script>
 </head>
 <body>
- <a class="skip" href="#content">跳至內容</a>
- <header class="masthead">
-  <div class="masthead-inner">
-   <a href="./" class="identity" aria-label="鳳啟東方 · Phoenix Oriental">
-    <img src="assets/identity.webp" width="56" height="42" alt="">
-    <span>鳳啟東方<small lang="en">PHOENIX ORIENTAL</small></span>
-   </a>
-   <nav aria-label="主選單">
-    <a href="#story" data-copy="story">品牌故事</a>
-    <a href="#collections" data-copy="collections">四大藝術系列</a>
-    <a href="museum/" data-copy="museum">五行繡境</a>
-   </nav>
-   <button class="language" type="button" aria-label="Switch to English" lang="en">EN</button>
-  </div>
- </header>
- <main id="content">
-  <section class="hero" aria-labelledby="hero-title">
-   <img class="hero-image" src="assets/foyer.webp" fetchpriority="high" alt="">
-   <div class="hero-inner">
-    <p class="eyebrow">PHOENIX ORIENTAL</p>
-    <h1 id="hero-title"><span data-copy="title">東方藝術</span><span data-copy="title2">與錦繡生活</span></h1>
-    <p class="hero-line" data-copy="tagline">一針一線，繡見東方。</p>
-    <div class="hero-actions"><a class="primary" href="museum/"><span data-copy="enter">走進五行繡境</span><span aria-hidden="true">↗</span></a>
-     <a class="quiet" href="#collections"><span data-copy="collections">四大藝術系列</span><span aria-hidden="true">↓</span></a></div>
-   </div>
-   <div class="city-line"><span data-copy="chaozhou">潮州 · 尋根</span><span data-copy="shenzhen">深圳 · 展翼</span><span data-copy="hongkong">香港 · 遠航</span></div>
-  </section>
-  <section class="museum-feature" aria-labelledby="museum-title">
-   <a class="feature-image" href="museum/" aria-labelledby="museum-title"><img src="museum/gate/front.webp" alt="" width="1440" height="810" loading="lazy"></a>
-   <div class="feature-copy">
-    <p class="eyebrow" data-copy="museum">五行繡境</p>
-    <h2 id="museum-title" data-copy="gate">鳳啟時光之門</h2>
-    <p data-copy="visit">循絲線走入白蘭森林，在八方來風中尋訪五館三廊。</p>
-    <a class="quiet" href="museum/"><span data-copy="enter">走進五行繡境</span><span aria-hidden="true">→</span></a>
-   </div>
-  </section>
-  <section class="collections" id="collections" aria-labelledby="collections-title">
-   <div class="collection-intro">
-    <p class="eyebrow">THE COLLECTIONS</p>
-    <h2 id="collections-title" data-copy="collections">四大藝術系列</h2>
-    <p data-copy="seriesLine">從潮繡的盤金與絲光，讀到原創設計與今日雅禮。</p>
-    <img src="assets/silk.webp" alt="" loading="lazy" width="900" height="506">
-   </div>
-   <div class="collection-list">
-    <a href="museum/#gold"><small>01</small><span><strong data-copy="gold">經典潮繡</strong><span data-copy="goldLine">傳世珍藏</span></span><i aria-hidden="true">↗</i></a>
-    <a href="museum/#water"><small>02</small><span><strong data-copy="water">中國名畫</strong><span data-copy="waterLine">錦繡新生</span></span><i aria-hidden="true">↗</i></a>
-    <a href="museum/#fire"><small>03</small><span><strong data-copy="fire">鶴潼原創</strong><span data-copy="fireLine">藝術典藏</span></span><i aria-hidden="true">↗</i></a>
-    <a href="museum/#lifestyle"><small>04</small><span><strong data-copy="gifts">錦繡生活</strong><span data-copy="giftsLine">東方雅禮</span></span><i aria-hidden="true">↗</i></a>
-   </div>
-  </section>
-  <section class="brand-story" id="story" aria-labelledby="story-title">
-   <div class="brand-emblem"><img src="assets/identity.webp" alt="鳳啟東方官方 A 版標識" width="560" height="420" loading="lazy"></div>
-   <div class="brand-copy">
-    <p class="eyebrow" data-copy="story">品牌故事</p>
-    <h2 id="story-title" data-copy="emblem">金鳳白蘭 · 故鄉之印</h2>
-    <div id="brand-letter"><p>一枚標識，一份鄉情。</p><p>潮州，古稱鳳城。</p></div>
-    <details id="founders-letter">
-     <summary data-copy="founder">創辦人手記｜我的故鄉，我的東方</summary>
-     <div id="founder-copy"></div>
-     <p data-copy="signature">鶴潼 Fiona · 鳳啟東方創辦人</p>
-    </details>
-   </div>
-  </section>
- </main>
- <footer class="footer"><span>鳳啟東方 · PHOENIX ORIENTAL</span><a href="#content" data-copy="top">回到頁首 ↑</a></footer>
+ <div id="museum"></div>
+ <noscript>請啟用 JavaScript 參觀五行繡境。 Enable JavaScript to visit the museum.</noscript>
 </body>
 </html>

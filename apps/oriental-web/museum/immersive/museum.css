@@ -156,3 +156,9 @@ html[lang=zh-Hant] .garden-copy h1{font-size:clamp(39px,3.8vw,57px);white-space:
 .hall-chapters{margin:10px 0 25px;padding:0;list-style:none}
 .hall-chapters li{border-block-start:1px solid var(--rule);padding:9px 0}
 .hall-chapters p{margin:4px 0 0;color:var(--muted)}
+
+/* Secondary navigation shares the existing header's spacing and contrast. */
+.about-link {font-size:13px;white-space:nowrap}
+.about-link:hover {color:#d6b477}
+@media (max-width:580px) {.about-link {font-size:12px}}
+@media (max-width:350px) {.masthead nav {gap:8px}.masthead {padding-inline:10px}.identity small {font-size:7px}}

@@ -1,6 +1,11 @@
 'use strict';
 (() => {
  const app = document.querySelector('#museum');
+ const museumBase = new URL('../', document.currentScript.src);
+ const media = path => new URL(path, museumBase).href;
+ const home = media('../');
+ const about = media('../about.html');
+ const identity = media('../assets/identity.webp');
  const isHall = key => Object.hasOwn(HALLS, key);
  let locale = localStorage.getItem('phoenix-museum-language') === 'en' ? 'en' : 'zh';
  let renderedRoute = '';
@@ -8,8 +13,8 @@
  const copy = (zh, en) => locale === 'en' ? en : zh;
  const choose = pair => copy(...pair);
  const label = key => choose(HALLS[key].place) + ' · ' + choose(HALLS[key].name);
- const logo = '<img src="../assets/identity.webp" alt="鳳啟東方 · PHOENIX ORIENTAL" width="64" height="48">';
- const forest = 'immersive/forest.webp';
+ const logo = `<img src="${identity}" alt="鳳啟東方 · PHOENIX ORIENTAL" width="64" height="48">`;
+ const forest = media('immersive/forest.webp');
  const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const route = () => {
   const key = location.hash.slice(1);
@@ -18,16 +23,16 @@
  };
 
  function header(key) {
-  return `<header class="masthead"><a class="identity" href="../">${logo}<span><strong>鳳啟東方</strong><small>PHOENIX ORIENTAL</small></span></a>
+  return `<header class="masthead"><a class="identity" href="${home}">${logo}<span><strong>鳳啟東方</strong><small>PHOENIX ORIENTAL</small></span></a>
    <nav aria-label="${copy('展館導覽','Museum navigation')}">
-   <a class="garden-link" href="../">${copy('首頁','Home')}</a>
+   <a class="about-link" href="${about}">${copy('品牌與展藏','About & collections')}</a>
    ${key !== 'gate' && key !== 'garden' ? `<a class="garden-link" href="#garden">${copy('八方導覽','Garden map')}</a>` : ''}
    <button class="locale" type="button" data-action="language" aria-label="${copy('Switch to English','切換繁體中文')}" lang="${copy('en','zh-Hant')}">${copy('EN','繁體')}</button></nav></header>`;
  }
  function gate() {
   return `<section class="threshold" aria-labelledby="view-heading">
    <div class="gate-media">
-    <img class="gate-still" src="gate/front.webp" alt="" fetchpriority="high">
+    <img class="gate-still" src="${media('gate/front.webp')}" alt="" fetchpriority="high">
     <video id="gate-motion" playsinline muted preload="none" aria-hidden="true"></video>
     <img class="gate-forest" src="${forest}" alt="">
    </div>
@@ -63,10 +68,10 @@
      </div>
      <figure class="garden-frame">
        <div class="garden-art" data-parallax>
-        <img class="garden-image" src="immersive/garden.webp" width="1536" height="1024" alt="${copy('八片絲羽環繞中央鳳凰，五館三廊沿水展開','Eight silk feathers encircle a phoenix, with five pavilions and three corridors around the water')}">
+        <img class="garden-image" src="${media('immersive/garden.webp')}" width="1536" height="1024" alt="${copy('八片絲羽環繞中央鳳凰，五館三廊沿水展開','Eight silk feathers encircle a phoenix, with five pavilions and three corridors around the water')}">
         <div class="water-glow" aria-hidden="true"></div>
         <div class="feather-lights" aria-hidden="true">${feathers}</div>
-        <div class="trigram-ring" aria-hidden="true">${circle}<img src="../assets/identity.webp" alt=""></div>
+        <div class="trigram-ring" aria-hidden="true">${circle}<img src="${identity}" alt=""></div>
         ${points}
        </div>
        <figcaption>${copy('根在潮州　翼在深圳　窗在香港','Chaozhou roots · Shenzhen wings · Hong Kong window')}</figcaption>
@@ -81,7 +86,7 @@
   return `<article class="exhibition public-exhibition">
    <section class="room-opening" aria-labelledby="view-heading">
     <figure class="room-art" data-parallax>
-      <img src="${room.image}" alt="">
+      <img src="${media(room.image)}" alt="">
       <div class="silk-light" aria-hidden="true"></div>
       <figcaption class="concept-caption">${copy('五行繡境 · 場景意象','The Embroidery Garden · Concept art')}</figcaption>
     </figure>
@@ -145,7 +150,7 @@
   motion.addEventListener('playing',() => { threshold.dataset.phase = 'playing'; },{once:true,signal});
   motion.addEventListener('ended',finish,{once:true,signal});
   motion.addEventListener('error',finish,{once:true,signal});
-  motion.src = 'immersive/phoenix-gate-7s2.mp4';
+  motion.src = media('immersive/phoenix-gate-7s2.mp4');
   motion.play().catch(finish);
  }
 
