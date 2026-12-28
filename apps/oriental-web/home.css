@@ -1,0 +1,86 @@
+:root {
+ --night:#0a211a;--dark:#0d2c23;--green:#193c31;--light:#f4eddd;
+ --gold:#cbaa70;--line:#c9ae7774;
+ --serif:"Noto Serif CJK TC","Songti TC","PMingLiU",Georgia,serif;
+ --sans:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--light);font:15px/1.65 var(--sans)}
+button,a{color:inherit}
+a{text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+h1,h2,strong{font-family:var(--serif);font-weight:500;line-height:1.18;margin:0}
+:focus-visible{outline:2px solid #d8ae69;outline-offset:4px}
+.skip{position:fixed;z-index:20;top:8px;left:8px;transform:translateY(-200%);background:var(--light);color:var(--dark);padding:10px}
+.skip:focus{transform:none}
+.masthead{position:absolute;inset:0 0 auto;z-index:3;background:linear-gradient(#081d16ef,transparent)}
+.masthead-inner{min-height:83px;max-width:1600px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:26px;padding:12px clamp(24px,5vw,80px)}
+.identity{display:flex;gap:12px;align-items:center;width:max-content;font:18px var(--serif);letter-spacing:.13em}
+.identity img{object-fit:contain;border:1px solid var(--line);border-radius:1px}
+.identity small{display:block;font:9px/1.8 Georgia,serif;letter-spacing:.19em;color:#e5c88f}
+.masthead nav{display:flex;align-items:center;gap:30px}
+.masthead nav a,.language{min-height:44px;display:inline-flex;align-items:center;font-size:13px;color:#f0e3cc}
+.masthead nav a:hover,.quiet:hover{color:var(--gold)}
+.language{justify-self:end;background:#071b14cc;border:1px solid var(--line);padding:0 12px;cursor:pointer}
+.hero{min-height:clamp(555px,86svh,880px);isolation:isolate;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero::after,.hero-image{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero-image{object-fit:cover;object-position:center 50%}
+.hero::after{content:"";z-index:-1;background:linear-gradient(90deg,#071c15f7 3%,#081d16d8 26%,#091e1673 47%,transparent 75%),linear-gradient(0deg,#0b241ceb,transparent 27%)}
+.hero-inner{padding:100px clamp(24px,8vw,125px) 105px;max-width:1600px;width:100%;margin:auto}
+.eyebrow{font:600 11px/1.8 var(--sans);letter-spacing:.28em;color:var(--gold);margin:0 0 14px;text-transform:uppercase}
+.hero h1{font-size:clamp(54px,7.7vw,112px);letter-spacing:.045em}
+.hero h1 span{display:block}
+html[lang=en] .hero h1{font-size:clamp(50px,7.3vw,108px);letter-spacing:-.022em}
+.hero-line{margin:20px 0 29px;color:#e8d7b6;font:clamp(16px,2vw,24px)/1.5 var(--serif);letter-spacing:.04em}
+.hero-actions{display:flex;gap:23px;align-items:center;flex-wrap:wrap}
+.primary,.quiet{min-height:46px;display:inline-flex;gap:15px;align-items:center;font-size:14px;width:fit-content}
+.primary{padding:9px 18px;background:#e5cd9d;color:#173227;border:1px solid #e8d09e}
+.primary:hover{background:#f6e3ba}
+.quiet{border-bottom:1px solid var(--line)}
+.city-line{position:absolute;bottom:0;left:0;right:0;min-height:64px;display:flex;align-items:center;gap:26px;padding:8px clamp(24px,8vw,125px);border-top:1px solid #d2b67d48;font-size:12px;color:#dbc8a4}
+.museum-feature,.collections,.brand-story{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:clamp(25px,5vw,84px);padding:clamp(37px,6.3vw,96px) clamp(24px,8vw,125px);max-width:1600px;margin:auto}
+.museum-feature{align-items:center}
+.feature-image{display:block;border:1px solid var(--line);overflow:hidden}
+.feature-image img{width:100%;height:auto;transition:transform .6s}
+.feature-image:hover img{transform:scale(1.018)}
+.feature-copy h2,.collections h2,.brand-copy h2{font-size:clamp(31px,4vw,58px)}
+.feature-copy p:not(.eyebrow),.collection-intro p:not(.eyebrow){color:#d0d6c7;max-width:34ch;margin:15px 0}
+.collections{border-block:1px solid var(--line);background:var(--green)}
+.collection-intro img{max-height:230px;width:100%;object-fit:cover;margin-top:27px}
+.collection-list{display:grid;align-self:center;border-top:1px solid var(--line)}
+.collection-list a{padding:13px 2px;display:grid;grid-template-columns:32px 1fr auto;align-items:center;gap:14px;border-bottom:1px solid var(--line);min-height:70px}
+.collection-list a:hover strong{color:var(--gold)}
+.collection-list strong{font-size:clamp(21px,2.5vw,35px)}
+.collection-list span span{display:block;color:#ded7c1;font-size:12px;margin-top:5px}
+.collection-list :is(small,i){color:var(--gold);font:13px Georgia,serif}
+.brand-story{grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);color:#15382c;background:#f4eddf}
+.brand-emblem{align-self:start;border:1px solid #b9a477;justify-self:start}
+.brand-emblem img{width:min(100%,470px);height:auto}
+.brand-story .eyebrow{color:#765323}
+.brand-copy p{color:#40584d;max-width:67ch}
+#founders-letter{border-top:1px solid #a68d5a80;padding-top:13px}
+summary{cursor:pointer}
+.footer{display:flex;justify-content:space-between;gap:15px;padding:28px clamp(24px,8vw,125px);color:#d2c09a;font-size:12px}
+@media(max-width:750px){
+ .masthead-inner{grid-template-columns:1fr auto;gap:3px 12px;padding:11px 17px;min-height:0}
+ .masthead nav{grid-row:2;grid-column:1/-1;gap:17px}
+ .masthead nav a{font-size:12px}
+ .identity img{width:44px;height:33px}
+ .identity{font-size:15px}
+ .language{grid-row:1;grid-column:2}
+ .hero{min-height:max(620px,83svh);align-items:end}
+ .hero-image{object-position:61% center}
+ .hero::after{background:linear-gradient(0deg,#071d15 1%,#071d15c9 33%,#091f1647 70%,transparent),linear-gradient(180deg,#081e16ae,transparent 45%)}
+ .hero-inner{padding:124px 23px 113px}
+ .hero h1{font-size:clamp(47px,11vw,78px);letter-spacing:.025em}
+ html[lang=en] .hero h1{font-size:clamp(46px,11vw,78px)}
+ .hero-actions{gap:14px}
+ .city-line{gap:12px;padding:7px 18px;font-size:11px}
+ .museum-feature,.collections,.brand-story{grid-template-columns:1fr;gap:23px}
+ .museum-feature .feature-image{order:1}
+ .brand-emblem img{max-width:220px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature-image img{transition:none}}
+.primary span[aria-hidden],.collection-list i,.quiet span[aria-hidden]{font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif}

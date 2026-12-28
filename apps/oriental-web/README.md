@@ -1,3 +1,14 @@
-# apps/oriental-web
+# 鳳啟東方 · PHOENIX ORIENTAL
 
-Reserved directory. No production implementation or private assets included.
+首頁候選以 PO-WEB-01 的金絲序廳、標識與已接入的品牌故事為基礎，更新首頁排版，沿用「東方藝術與錦繡生活」與四大系列。入口接至 PO-2D-MUSEUM-01 的凤凰大門及八方來風。
+
+在倉庫根目錄執行 `python3 -m http.server 8080 --bind 127.0.0.1`，然後瀏覽 http://127.0.0.1:8080/ 。直接瀏覽 /apps/oriental-web/ 亦可。站點使用靜態檔案，在子路徑下可正常載入。首頁、中英文、八個館廊入口及原版迎賓均可本地審看。
+
+## 視覺來源
+
+- PO-WEB-01-Source.zip 的 SHA-256 為 `796921dc4fdfccfe1f9dbba861f0356982e593a44c49711b18920ee890204094`。沿用品牌及創辦人文案。首頁序廳、絲線道具圖及 A 版標識為網頁預覽衍生檔。
+- 門、白蘭森林與八方導覽選用已交付的場景預覽。《月白五馆三廊》以 1,140 像素網頁圖呈現，五館三廊座標沿用二維樣板。
+- 7.2 秒影片的 Git blob 為 `9721a8213727fa988444a7e4d80cce0d0f515586`，與 `handoff/po-r09-engineering` 一致。
+- 完整茶文化資料、圖板與放大對照在私有候選。此分支含品牌首頁、數字展館入口與公開策展簡介。原始私人肖像、未公開研究圖板、館藏高清原件及三維源件仍由私有工程保存。
+
+`SHA256SUMS.txt` 核對本應用全部公開檔案。發布狀態為 RELEASE HOLD。
